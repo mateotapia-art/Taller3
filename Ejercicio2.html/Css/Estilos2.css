@@ -1,0 +1,146 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    background: #f9f9f9;
+    color: #333;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 60px;
+    background: white;
+    position: sticky;
+    top: 0;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.navbar .logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.nav-links{
+ text-decoration: none;
+ color: #333;
+ gap: 20px;
+
+}
+
+.nav-links a{
+    text-decoration: none;
+    display: flex;
+    gap: 20px;
+
+}
+
+.btn-primario {
+    background: #5b0a28;
+    color: white;
+    padding: 8px 18px;
+    border-radius: 20px;
+    text-decoration: none;
+}
+
+
+.banner {
+    background: url('../recursos2/Acantilado.jpeg') no-repeat center center/cover;
+    height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: left;
+    padding-left: 60px;
+    color: white;
+    text-shadow: 0 2px 5px rgba(0,0,0,0.4);
+}
+
+.banner h1 {
+    font-size: 50px;
+    margin-bottom: 10px;
+}
+
+.banner p {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.banner span {
+    display: block;
+    margin-bottom: 20px;
+    font-size: 14px;
+    color: #ddd;
+}
+
+.btn-Secundario{
+    background: #fff;
+    color: #5b0a28;
+    padding: 10px 20px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-weight: bold;
+
+}
+
+.places {
+    text-align: center;
+    margin: 50px 0 30px;
+}
+
+.places h2 {
+    font-size: 28px;
+}
+
+.subtitle {
+    color: gray;
+    font-size: 14px;
+}
+
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    padding: 0 60px 60px;
+}
+.folleto{
+    
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: center;
+    padding-bottom: 15px;
+
+}
+ 
+.folleto img{
+ width: 100%;
+ height: 200px;
+ object-fit: cover;
+
+}
+.folleto h3{
+ margin: 10px ;
+
+}
+.folleto p {
+    font-size: 14px;
+    color: #555;
+    padding: 10px;
+}
+
+.folleto .btn-xd {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 8px 15px;
+    border: 1px solid crimson;
+    border-radius: 5px;
+    color: crimson;
+    text-decoration: none;
+
+}
+
+.folleto .btn-xd:hover{
+    background: crimson;
+    color: white;
+}
